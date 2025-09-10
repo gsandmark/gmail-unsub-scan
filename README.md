@@ -42,7 +42,7 @@ This script was created to:
 
 1. Open a new or existing Google Sheet
 2. Go to `Extensions` > `Apps Script`
-3. Paste in the contents of `Code.gs`
+3. Paste in the contents of `unsub.gs`
 4. Save the script project
 5. Close the Apps Script editor and reload the sheet
 6. Use the new "Unsub Tools" menu that appears at the top
